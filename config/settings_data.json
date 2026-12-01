@@ -1502,8 +1502,16 @@
       "swiper-home": {
         "type": "swiper-home",
         "blocks": {
+          "image_3WhQUj": {
+            "type": "image",
+            "settings": {
+              "image": "shopify://shop_images/THE_ARCHIVE_SALE_4_Desktop.jpg",
+              "alt_text": ""
+            }
+          },
           "image_TM9NH4": {
             "type": "image",
+            "disabled": true,
             "settings": {
               "image": "shopify://shop_images/LAURA.jpg",
               "alt_text": ""
@@ -1511,6 +1519,7 @@
           },
           "image_jEFPTj": {
             "type": "image",
+            "disabled": true,
             "settings": {
               "image": "shopify://shop_images/DATA_crop.png",
               "alt_text": ""
@@ -1518,6 +1527,7 @@
           },
           "image_r3pBFw": {
             "type": "image",
+            "disabled": true,
             "settings": {
               "image": "shopify://shop_images/SCAN_BZ23_ACQUA.jpg",
               "alt_text": ""
@@ -1525,6 +1535,7 @@
           },
           "image_yh6mRP": {
             "type": "image",
+            "disabled": true,
             "settings": {
               "image": "shopify://shop_images/SCAN_BZ23_inside.jpg",
               "alt_text": ""
@@ -1532,6 +1543,7 @@
           },
           "image_DPAkXj": {
             "type": "image",
+            "disabled": true,
             "settings": {
               "image": "shopify://shop_images/SCAN_BZ23_T-SHIRT.jpg",
               "alt_text": ""
@@ -1539,6 +1551,7 @@
           },
           "image_H7CcTr": {
             "type": "image",
+            "disabled": true,
             "settings": {
               "image": "shopify://shop_images/BUFFALO_COVER_2026_-_Cary_Kwok_2023_-_And_I_Sit_Alone_-_Chapter_2_BUFFALO_EDITION_2__crop_2.jpg",
               "alt_text": ""
@@ -1546,6 +1559,7 @@
           },
           "image_rga6PY": {
             "type": "image",
+            "disabled": true,
             "settings": {
               "image": "shopify://shop_images/SCAN_BZ23_HUO.jpg",
               "alt_text": ""
@@ -1553,6 +1567,7 @@
           },
           "image_xYT43M": {
             "type": "image",
+            "disabled": true,
             "settings": {
               "image": "shopify://shop_images/BZ23_lamp_x1_a6cd65c3-f75b-4135-a758-4d3ca9a49799.jpg",
               "alt_text": ""
@@ -1560,6 +1575,7 @@
           },
           "image_kCYwjU": {
             "type": "image",
+            "disabled": true,
             "settings": {
               "image": "shopify://shop_images/SCAN_BZ23_Robyn_1.jpg",
               "alt_text": ""
@@ -1567,6 +1583,7 @@
           }
         },
         "block_order": [
+          "image_3WhQUj",
           "image_TM9NH4",
           "image_jEFPTj",
           "image_r3pBFw",
