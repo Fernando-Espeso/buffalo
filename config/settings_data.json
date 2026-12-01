@@ -1519,14 +1519,7 @@
           "image_CxJ9Rd": {
             "type": "image",
             "settings": {
-              "image": "shopify://shop_images/slider_1.jpg",
-              "alt_text": ""
-            }
-          },
-          "image_3WhQUj": {
-            "type": "image",
-            "settings": {
-              "image": "shopify://shop_images/slider_2.jpg",
+              "image": "shopify://shop_images/slider_3.jpg",
               "alt_text": ""
             }
           },
@@ -1607,7 +1600,6 @@
           "image_a3zpQ3",
           "image_3cPjcd",
           "image_CxJ9Rd",
-          "image_3WhQUj",
           "image_TM9NH4",
           "image_jEFPTj",
           "image_r3pBFw",
