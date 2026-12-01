@@ -25,13 +25,12 @@
           },
           "hero_eH7mmr": {
             "type": "hero",
-            "disabled": true,
             "settings": {
-              "hero_image": "shopify://shop_images/IMG_6497.jpg",
-              "goto": "shopify://products/issue-20-success-etc",
-              "video_url_1": "shopify://products/issue-21-aw-25-26",
-              "hero_text": "<p>ISSUE 21 AW25-26</p>",
-              "info": "<p>The back-and-forth is the latest example of the cycle between the two leaders, in which Mr. Trump teases some kind of diplomatic breakthrough, only to be pulled back by Mr. Putin. Mr. Trump has by turns courted the Russian leader and threatened him — but has never taken action to punish Russia in a meaningful way.</p>"
+              "hero_image": "shopify://shop_images/THE_ARCHIVE_SALE_4_Desktop.jpg",
+              "goto": "",
+              "video_url_1": "",
+              "hero_text": "",
+              "info": ""
             }
           },
           "hero_wbLAMX": {
