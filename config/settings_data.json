@@ -27,7 +27,7 @@
             "type": "hero",
             "settings": {
               "hero_image": "shopify://shop_images/THE_ARCHIVE_SALE_4_Desktop.jpg",
-              "goto": "",
+              "goto": "https://www.buffalozine.com/collections/all",
               "video_url_1": "",
               "hero_text": "",
               "info": ""
