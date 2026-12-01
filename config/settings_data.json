@@ -1502,6 +1502,20 @@
       "swiper-home": {
         "type": "swiper-home",
         "blocks": {
+          "image_a3zpQ3": {
+            "type": "image",
+            "settings": {
+              "image": "shopify://shop_images/slider_1.jpg",
+              "alt_text": ""
+            }
+          },
+          "image_3cPjcd": {
+            "type": "image",
+            "settings": {
+              "image": "shopify://shop_images/slider_2.jpg",
+              "alt_text": ""
+            }
+          },
           "image_CxJ9Rd": {
             "type": "image",
             "settings": {
@@ -1590,6 +1604,8 @@
           }
         },
         "block_order": [
+          "image_a3zpQ3",
+          "image_3cPjcd",
           "image_CxJ9Rd",
           "image_3WhQUj",
           "image_TM9NH4",
