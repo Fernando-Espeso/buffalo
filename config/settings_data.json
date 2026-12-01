@@ -1505,14 +1505,14 @@
           "image_CxJ9Rd": {
             "type": "image",
             "settings": {
-              "image": "shopify://shop_images/THE_ARCHIVE_SALE_4_Desktop.jpg",
+              "image": "shopify://shop_images/slider_1.jpg",
               "alt_text": ""
             }
           },
           "image_3WhQUj": {
             "type": "image",
             "settings": {
-              "image": "shopify://shop_images/THE_ARCHIVE_SALE_4_Desktop.jpg",
+              "image": "shopify://shop_images/slider_2.jpg",
               "alt_text": ""
             }
           },
