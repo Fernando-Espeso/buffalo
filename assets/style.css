@@ -2179,8 +2179,7 @@ div#bag {
   display: none !important;
 }
 /* Hide product labels */
-.unique-size,
-#bag {
+#shopify-section-main-product .unique-size,
+#shopify-section-main-product #bag {
   display: none !important;
 }
-
