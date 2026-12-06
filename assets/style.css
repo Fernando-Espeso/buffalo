@@ -2178,5 +2178,9 @@ div#bag {
   .title-page {
   display: none !important;
 }
+/* Hide product labels */
+.unique-size,
+#bag {
+  display: none !important;
 }
 
