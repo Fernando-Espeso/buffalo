@@ -1042,6 +1042,7 @@
               "product": "issue-23-aw-26",
               "half": true,
               "third": false,
+              "hover_image": "shopify://shop_images/Product_Grid_Cover_3000_x_2143_HUO.jpg",
               "cover": "shopify://shop_images/Product_Grid_Cover_3000_x_2143_LR.jpg",
               "video_url": ""
             }
@@ -1052,6 +1053,7 @@
               "product": "issue-22",
               "half": false,
               "third": false,
+              "hover_image": "shopify://shop_images/BZ22_Covers_5_Side.jpg",
               "cover": "shopify://shop_images/BZ22_Covers_1.jpg",
               "video_url": ""
             }
