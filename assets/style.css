@@ -2174,4 +2174,9 @@ div#bag {
     --font: 'Helvetica, sans-serif;';
     --fontsec: 'times new roman';
   }
+
+  .title-page {
+  display: none !important;
 }
+}
+
