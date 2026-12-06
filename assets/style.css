@@ -2115,15 +2115,16 @@ div#main-product {
     position: relative;
     padding: 0;
 }
+
 .swiper-article .swiper-slide img {
-    display: flex
-;
-    padding: 10px;
-    height: auto;
-    width: 100%;
-    object-fit: contain;
-    align-items: center;
+  display: flex;
+  padding: 10px;
+  height: auto;
+  width: 100%;
+  object-fit: contain;
+  align-items: center;
 }
+
 .swiper-pagination {
     position: relative!important;
 }
