@@ -2183,3 +2183,6 @@ div#bag {
 #bag {
   display: none !important;
 }
+body {
+  outline: 5px solid red !important;
+}
