@@ -2179,7 +2179,7 @@ div#bag {
   display: none !important;
 }
 /* Hide product labels */
-#shopify-section-main-product .unique-size,
-#shopify-section-main-product #bag {
+.unique-size,
+#bag {
   display: none !important;
 }
