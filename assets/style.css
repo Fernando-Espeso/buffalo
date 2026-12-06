@@ -2179,5 +2179,9 @@ div#bag {
   .title-page {
   display: none !important;
 }
-
+/* Hide T-shirt product buttons */
+.head-product .unique-size,
+.head-product #bag {
+    display: none !important;
+}
 
